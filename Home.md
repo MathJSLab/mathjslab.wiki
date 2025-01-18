@@ -36,3 +36,5 @@ This software is intended for **educational purposes**, to provide teachers and
 students with a computer aided calculation tool that is capable of running in
 a browser environment. So it can be easily adapted to be used on different devices
 and environments.
+
+[English](help/en/sin.md) - [Español](help/es/sin.md) - [Português](help/pt/sin.md)
